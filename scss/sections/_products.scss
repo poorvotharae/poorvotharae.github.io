@@ -1,0 +1,35 @@
+@use "../abstracts/variables" as *;
+.products {
+  text-decoration: none;
+}
+.product-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-bottom: 25px;
+}
+.filter-button {
+  padding: 9px 16px;
+  border: 1px solid $color-border;
+  border-radius: 99px;
+  background: #fff;
+  color: #59636c;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 700;
+}
+.filter-button:hover,
+.filter-button.is-active {
+  border-color: $color-orange;
+  background: $color-orange;
+  color: $color-ink;
+}
+.filter-button:focus-visible {
+  outline: 3px solid rgba($color-orange, 0.35);
+  outline-offset: 3px;
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}

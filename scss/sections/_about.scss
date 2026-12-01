@@ -1,0 +1,23 @@
+@use "../abstracts/variables" as *;
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 7%;
+}
+.about__image {
+  min-height: 530px;
+  border-radius: $radius-md;
+  background: url("https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1100&q=85")
+    center/cover;
+}
+.about__content h2 {
+  margin-bottom: 20px;
+}
+.about__content > p:not(.eyebrow) {
+  font-size: 13px;
+  line-height: 1.85;
+}
+.about__content .button {
+  margin-top: 9px;
+}

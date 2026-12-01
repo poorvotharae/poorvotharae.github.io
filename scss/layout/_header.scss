@@ -1,0 +1,78 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+#site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.site-header {
+  position: relative;
+  // Remove the existing sticky positioning properties
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: $header-height;
+  padding-inline: max(24px, calc((100vw - $container) / 2));
+  background: $color-ink;
+  color: $color-white;
+  border-bottom: 1px solid rgba($color-white, 0.1);
+}
+.site-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  color: inherit;
+  text-decoration: none;
+}
+.site-brand__mark {
+  width: 43px;
+  height: 43px;
+  object-fit: contain;
+}
+.site-brand__text {
+  font-family: $font-heading;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+}
+.site-brand__text small {
+  display: block;
+  margin-top: 4px;
+  font-size: 9px;
+  letter-spacing: 0.32em;
+}
+.primary-nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.primary-nav a {
+  position: relative;
+  padding-block: 28px;
+  color: #e3e7ea;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+.primary-nav a:hover {
+  color: $color-orange;
+}
+.header-contact {
+  padding: 11px 17px;
+  border-radius: $radius-sm;
+  background: $color-orange;
+  color: $color-ink;
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+}
+.menu-toggle {
+  display: none;
+}

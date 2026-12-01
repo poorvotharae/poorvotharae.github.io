@@ -1,0 +1,46 @@
+@use "../abstracts/variables" as *;
+.enquiry-form {
+  padding: 32px;
+  border-radius: $radius-lg;
+  background: $color-white;
+  color: $color-ink;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.18);
+}
+.enquiry-form h3 {
+  margin-bottom: 23px;
+  font-size: 25px;
+}
+.enquiry-form label {
+  display: block;
+  margin: 13px 0 7px;
+  color: #4d5862;
+  font-size: 11px;
+  font-weight: 700;
+}
+.enquiry-form input,
+.enquiry-form select,
+.enquiry-form textarea {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  padding: 12px 13px;
+  border: 1px solid $color-border;
+  border-radius: $radius-sm;
+  background: #fff;
+  color: $color-ink;
+  font-size: 13px;
+}
+.enquiry-form input:focus,
+.enquiry-form select:focus,
+.enquiry-form textarea:focus {
+  outline: 2px solid rgba($color-orange, 0.35);
+  border-color: $color-orange;
+}
+.enquiry-form textarea {
+  resize: vertical;
+}
+.enquiry-form__note {
+  margin: 12px 0 0;
+  font-size: 10px;
+  text-align: center;
+}

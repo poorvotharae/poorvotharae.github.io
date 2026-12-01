@@ -1,0 +1,76 @@
+@use "../abstracts/variables" as *;
+.hero {
+  display: grid;
+  grid-template-columns: 0.94fr 1.06fr;
+  min-height: 620px;
+}
+.hero__content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 76px 7% 55px 0;
+}
+.hero__content .eyebrow {
+  color: #68737c;
+}
+.hero__content h1 {
+  margin-bottom: 22px;
+}
+.hero__description {
+  max-width: 490px;
+  margin-bottom: 27px;
+  font-size: 17px;
+}
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.hero__highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin: 48px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.hero__highlights li {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  max-width: 150px;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+.hero__highlights span {
+  color: $color-orange-dark;
+  font-size: 12px;
+  font-weight: 800;
+}
+.hero__visual {
+  position: relative;
+  min-height: 620px;
+  margin-right: calc((min(100vw - 48px, $container) - 100vw) / 2);
+  background:
+    linear-gradient(0deg, rgba(10, 16, 21, 0.55), transparent 48%),
+    url("https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1600&q=90")
+      center/cover;
+}
+.hero__visual-caption {
+  position: absolute;
+  right: 8%;
+  bottom: 8%;
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+  text-align: right;
+}
+.hero__visual-caption span {
+  font-size: 9px;
+  letter-spacing: 0.2em;
+}
+.hero__visual-caption strong {
+  font-family: $font-heading;
+  font-size: 25px;
+}
